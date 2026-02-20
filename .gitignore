@@ -1,0 +1,28 @@
+# Compilados Java
+*.class
+
+# Salidas típicas de IDE/build
+out/
+bin/
+target/
+build/
+
+# IntelliJ
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# SO
+.DS_Store
+Thumbs.db
+
+# Logs / temporales
+*.log
+*.tmp
